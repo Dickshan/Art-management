@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+client/dist/
+dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Uploads & runtime artifacts
+uploads/*
+!uploads/.gitkeep
+*.log
+
+# OS & unrelated local files
+.DS_Store
+folderr/
+project Artz

@@ -1,0 +1,15 @@
+module.exports = {
+  User: require('./User'),
+  Artist: require('./Artist'),
+  Category: require('./Category'),
+  Artwork: require('./Artwork'),
+  DigitalProduct: require('./DigitalProduct'),
+  Cart: require('./Cart'),
+  Wishlist: require('./Wishlist'),
+  Order: require('./Order'),
+  Payment: require('./Payment'),
+  Commission: require('./Commission'),
+  Review: require('./Review'),
+  ContactEnquiry: require('./ContactEnquiry'),
+  Newsletter: require('./Newsletter'),
+};
